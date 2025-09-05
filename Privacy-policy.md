@@ -45,8 +45,6 @@ By using the Shiny extension, you signify your acceptance of this policy. If you
 
 If you have any questions about this Privacy Policy, the practices of this extension, or your dealings with this extension, please contact us at:
 
-[Your Contact Email Address]
+help@moesound.org
 
 ***
-
-**Disclaimer:** This is a general template and may need to be modified to fit the specific functionalities and data collection practices of your Chrome extension "Shiny." It is recommended to consult with a legal professional to ensure compliance with all applicable laws and regulations, including but not limited to the General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA). You must be transparent with your users about the data you collect and how you use it.
